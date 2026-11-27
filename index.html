@@ -4,12 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Accueil</title>
+  <link rel="alternate" hreflang="fr" href="https://frabjous-axolotl-1a37ad.netlify.app/fr/">
+  <link rel="alternate" hreflang="en" href="https://frabjous-axolotl-1a37ad.netlify.app/en/">
 </head>
 <body>
   <nav aria-label="Choisir une langue">
     <ul>
-      <li><a href="/fr/">Accueil en français</a></li>
-      <li><a href="/en/">Home in english</a></li>
+      <li><a lang="fr" href="/fr/" onclick="document.cookie = 'nf_lang=fr; path=/; max-age=31536000; SameSite=Strict'">Accueil en français</a></li>
+      <li><a lang="en" href="/en/" onclick="document.cookie = 'nf_lang=en; path=/; max-age=31536000; SameSite=Strict'">Home in english</a></li>
     </ul>
   </nav>
 </body>
